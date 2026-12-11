@@ -22,14 +22,13 @@
 }
 
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{
   margin:0;
   background:rgb(var(--bg));
   color:rgb(var(--ink));
   font-family:'Cairo',system-ui,-apple-system,sans-serif;
   font-weight:400;
-  overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
 }
