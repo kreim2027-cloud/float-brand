@@ -161,62 +161,6 @@
     smoothP = targetP;
   }
 
-  const PARAMS = new URLSearchParams(location.search);
-  if (PARAMS.get('flat') !== null) {
-    document.body.classList.add('is-flat');
-    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-    return;
-  }
-
-  const FIXED = PARAMS.get('fixed');
-  if (FIXED !== null) {
-    const i = clamp(parseInt(FIXED, 10) || 0, 0, N - 1);
-    document.body.classList.add('is-fixed');
-    applyPalette(i);
-    setStage(i);
-    railFill.style.width = (i / (N - 1) * 100) + '%';
-    if (i > 0) { intro.classList.add('is-out'); }
-    hint.classList.add('is-hidden');
-    document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
-    fitWordmark();
-    return;
-  }
-
-  const qs = new URLSearchParams(location.search).get('s');
-  if (qs !== null) {
-    jumpTo(parseInt(qs, 10) || 0);
-    setTimeout(() => jumpTo(parseInt(qs, 10) || 0), 250);
-  }
-
-  function makeMotes() {
-    const box = document.getElementById('motes');
-    if (!box || reduce) return;
-    for (let i = 0; i < 14; i++) {
-      const d = document.createElement('div');
-      const s = 1.5 + Math.random() * 2.5;
-      d.className = 'mote';
-      d.style.cssText = 'left:' + (4 + Math.random() * 92).toFixed(1) + '%;top:' + (30 + Math.random() * 66).toFixed(1) +
-        '%;width:' + s.toFixed(1) + 'px;height:' + s.toFixed(1) + 'px;--dur:' + (14 + Math.random() * 12).toFixed(1) +
-        's;--dly:-' + (Math.random() * 18).toFixed(1) + 's;--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px;opacity:.45';
-      box.appendChild(d);
-    }
-  }
-
-  function fitWordmark() {
-    if (!wmSpan) return;
-    const vw = window.innerWidth;
-    const target = vw < 760 ? 0.84 : 0.56;
-    wmSpan.style.fontSize = '10vw';
-    const w = wmSpan.getBoundingClientRect().width;
-    if (!w) return;
-    const fs = 0.1 * vw * (target * vw) / w;
-    wmSpan.style.fontSize = Math.min(fs, vw * 0.62) + 'px';
-  }
-  fitWordmark();
-  makeMotes();
-  window.addEventListener('resize', fitWordmark);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitWordmark);
-
   readScroll();
   smoothP = targetP;
   onScrollUi();
