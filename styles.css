@@ -236,7 +236,8 @@ body.is-fixed .intro.is-out{opacity:0}
   opacity:.9;margin-bottom:6px;
 }
 .panel__title{margin:0 0 8px;font-size:clamp(1.5rem,2.3vw,2.1rem);font-weight:800;line-height:1.1}
-.panel__text{margin:0;font-size:clamp(.88rem,.95vw,1rem);line-height:1.8;color:rgba(var(--ink),.6)}
+.panel__text{margin:0;font-size:clamp(.88rem,.95vw,1rem);line-height:1.8;color:rgba(var(--ink),.68);
+  text-shadow:0 2px 18px rgba(0,0,0,.75)}
 
 .hint{
   position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:6;
@@ -328,6 +329,15 @@ body.is-fixed .intro.is-out{opacity:0}
 .foot img{width:28px;height:28px;opacity:.9}
 .foot a{margin-inline-start:auto;color:rgba(var(--ink),.6);transition:color .25s}
 .foot a:hover{color:rgb(var(--accent))}
+
+@media (max-height:790px) and (min-width:761px){
+  .hero{width:min(38vmin,340px);top:54%}
+  .wordmark{top:23%}
+  .intro h1{font-size:clamp(1.9rem,3.4vw,3rem)}
+  .intro p{font-size:.94rem;line-height:1.7;margin-bottom:16px}
+  .chips{margin-top:14px;padding:10px 13px}
+  .panel{bottom:8vh}
+}
 
 /* ---------- reveal ---------- */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
