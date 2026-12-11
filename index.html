@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>العوامة في الشارع — لعبة</title>
+<meta name="description" content="لعبة عوامة من فوق في شوارع القاهرة. اتزحلق، اتجنب العربيات، وكل ٢٠ متر بركة مياه تاخد فيها نفسك. خبطة واحدة وتقع.">
+<meta name="theme-color" content="#06070B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="العوامة في الشارع">
+<meta property="og:description" content="لعبة عوامة من فوق في شوارع القاهرة. خبطة واحدة وتقع.">
+<meta property="og:image" content="https://kreim2027-cloud.github.io/float-brand/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo_emblem.png">
+<link rel="preload" as="image" href="assets/hero_tube.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#scene">
+    <img src="assets/logo_emblem.png" alt="" width="36" height="36">
+    <span>العوامة في الشارع</span>
+  </a>
+  <nav class="nav__links" aria-label="أقسام الصفحة">
+    <a href="#stages">المراحل</a>
+    <a href="#facts">الأرقام</a>
+    <a href="#play">اللعب</a>
+  </nav>
+  <a class="btn btn--sm" href="https://kreim2027-cloud.github.io/float-game-godot/" target="_blank" rel="noopener">العب</a>
+</header>
+
+<main>
+  <section class="scene" id="scene" data-stage="0">
+    <div class="scene__sticky">
+      <div class="sky" aria-hidden="true"></div>
+      <div class="horizon" aria-hidden="true"></div>
+      <div class="motes" id="motes" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <div class="wordmark" id="wordmark" aria-hidden="true"><span>العوامة</span></div>
+
+      <div class="layers" id="layers" aria-hidden="true">
+        <div class="layer" data-depth="0.10" data-stages="0,1,2,3,4" style="--x:3%;--y:5%;--s:23vmin;--b:1.8px;--r:-7deg;--dur:12s;--dly:-2s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/palm.png" alt=""></div></div>
+        <div class="layer" data-depth="0.07" data-stages="0,1,4" style="--x:57%;--y:3%;--s:15vmin;--b:2px;--r:4deg;--dur:14s;--dly:-5s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/kiosk.png" alt=""></div></div>
+        <div class="layer" data-depth="0.18" data-stages="0,1,2,3,4" style="--x:63%;--y:20%;--s:15vmin;--b:1.1px;--r:2deg;--dur:10s;--dly:-1s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/lamp.png" alt=""></div></div>
+        <div class="layer" data-depth="0.22" data-stages="0,1,4" style="--x:11%;--y:46%;--s:12vmin;--b:1.3px;--r:-3deg;--dur:11s;--dly:-4s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/car_taxi.png" alt=""></div></div>
+        <div class="layer" data-depth="0.26" data-stages="0,4" style="--x:17%;--y:76%;--s:10vmin;--b:1.7px;--r:5deg;--dur:9s;--dly:-3s"><div class="layer__in"><img src="assets/ped_abaya.png" alt=""></div></div>
+        <div class="layer" data-depth="0.40" data-stages="0,1,2,3,4" style="--x:7%;--y:73%;--s:9vmin;--b:0px;--r:8deg;--dur:8s;--dly:-2.5s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/cone.png" alt=""></div></div>
+        <div class="layer" data-depth="0.44" data-stages="0,2,3,4" style="--x:88%;--y:80%;--s:9vmin;--b:0px;--r:-10deg;--dur:9.5s;--dly:-6s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/cone.png" alt=""></div></div>
+        <div class="layer" data-depth="0.30" data-stages="1,2" style="--x:60%;--y:78%;--s:15vmin;--b:.6px;--r:3deg;--dur:10.5s;--dly:-1.5s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/car_red.png" alt=""></div></div>
+        <div class="layer" data-depth="0.24" data-stages="0,1,2" style="--x:26%;--y:30%;--s:11vmin;--b:1.3px;--r:-5deg;--dur:12s;--dly:-7s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/ped_galabeya.png" alt=""></div></div>
+        <div class="layer" data-depth="0.34" data-stages="1,2" style="--x:64%;--y:42%;--s:13vmin;--b:.8px;--r:6deg;--dur:9s;--dly:-3.5s"><div class="layer__in"><img src="assets/fallen.png" alt=""></div></div>
+        <div class="layer" data-depth="0.28" data-stages="1,2,4" style="--x:88%;--y:48%;--s:13vmin;--b:1px;--r:-4deg;--dur:11s;--dly:-5.5s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/cart.png" alt=""></div></div>
+        <div class="layer layer--halo" data-depth="0.05" data-stages="2,3" style="--x:50%;--y:52%;--s:62vmin;--b:.5px;--r:0deg;--dur:16s;--dly:-2s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/splash.png" alt=""></div></div>
+        <div class="layer" data-depth="0.36" data-stages="2,3" style="--x:33%;--y:94%;--s:15vmin;--b:0px;--r:-8deg;--dur:10s;--dly:-4.5s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/pipe.png" alt=""></div></div>
+        <div class="layer" data-depth="0.38" data-stages="2,3" style="--x:76%;--y:86%;--s:12vmin;--b:0px;--r:7deg;--dur:9s;--dly:-1s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/worker.png" alt=""></div></div>
+        <div class="layer" data-depth="0.20" data-stages="2,3,4" style="--x:62%;--y:12%;--s:11vmin;--b:1.5px;--r:9deg;--dur:13s;--dly:-6.5s"><div class="layer__in"><img src="assets/pots.png" alt=""></div></div>
+        <div class="layer" data-depth="0.32" data-stages="4" style="--x:28%;--y:90%;--s:14vmin;--b:.5px;--r:4deg;--dur:10s;--dly:-2s"><div class="layer__in"><img loading="lazy" decoding="async" src="assets/car_silver.png" alt=""></div></div>
+        <div class="layer" data-depth="0.26" data-stages="2,4" style="--x:90%;--y:88%;--s:15vmin;--b:1px;--r:-6deg;--dur:12s;--dly:-8s"><div class="layer__in"><img src="assets/car_van.png" alt=""></div></div>
+      </div>
+
+      <div class="hero" id="hero">
+        <div class="hero__halo" aria-hidden="true"></div>
+        <div class="hero__bob">
+          <div class="hero__pose">
+            <img class="hero__img" src="assets/hero_tube.png" alt="راجل قاعد وسط عوامة برتقالي وأبيض" width="360" height="359">
+          </div>
+        </div>
+        <div class="hero__shadow" aria-hidden="true"></div>
+      </div>
+
+      <div class="intro" id="intro">
+        <span class="pill">لعبة عوامة · من فوق</span>
+        <h1>العوامة<br><em>في الشارع</em></h1>
+        <p>الشارع بيجرى تحتك، والعربيات جاية في وشك، وكل ٢٠ متر بركة مياه تاخد فيها نفسك. خبطة واحدة وتقع.</p>
+        <div class="intro__cta">
+          <a class="btn" href="https://kreim2027-cloud.github.io/float-game-godot/" target="_blank" rel="noopener">العبها دلوقتي</a>
+          <a class="btn btn--ghost" href="#stages">شوف المراحل</a>
+        </div>
+        <div class="chips">
+          <span class="chips__label">غيّر المشهد</span>
+          <div class="chips__row" id="chips">
+            <button class="chip is-on" data-goto="0">الشارع</button>
+            <button class="chip" data-goto="1">الزحمة</button>
+            <button class="chip" data-goto="2">البركة</button>
+            <button class="chip" data-goto="3">النطة</button>
+            <button class="chip" data-goto="4">الليل</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel">
+        <div class="panel__item is-on">
+          <span class="panel__num">٠١</span>
+          <h2 class="panel__title">الشارع</h2>
+          <p class="panel__text">الشارع بينزل تحت رجليك. تاكسي، نص نقل، وناس بتعدي من قدامك.</p>
+        </div>
+        <div class="panel__item">
+          <span class="panel__num">٠٢</span>
+          <h2 class="panel__title">الزحمة</h2>
+          <p class="panel__text">أربع عربيات في نفس الخط. غرزة واحدة غلط وتلاقي نفسك على الأسفلت.</p>
+        </div>
+        <div class="panel__item">
+          <span class="panel__num">٠٣</span>
+          <h2 class="panel__title">البركة</h2>
+          <p class="panel__text">كل ٢٠ متر بركة وعامل بيصلّح ماسورة. جواها العوامة بتتحكم أحسن وتنط.</p>
+        </div>
+        <div class="panel__item">
+          <span class="panel__num">٠٤</span>
+          <h2 class="panel__title">النطة</h2>
+          <p class="panel__text">من البركة للهوا. فوق الزحمة، ولحظة سكوت قبل ما تنزل تاني.</p>
+        </div>
+        <div class="panel__item">
+          <span class="panel__num">٠٥</span>
+          <h2 class="panel__title">الليل</h2>
+          <p class="panel__text">القاهرة بالليل، النور أصفر، والعوامة لسه ماشية. العبها واعرف توصل لفين.</p>
+        </div>
+      </div>
+
+      <div class="hint" id="hint" aria-hidden="true">انزل تشوف المشهد اللي بعده</div>
+      <div class="rail" aria-hidden="true"><div class="rail__fill" id="railFill"></div></div>
+    </div>
+  </section>
+
+  <section class="stages" id="stages">
+    <header class="sec-head reveal">
+      <span class="pill">٥ مشاهد</span>
+      <h2>الشارع بيتغيّر كل ما تنزل</h2>
+      <p>كل مشهد بلونه ونوره. الصفحة كلها بتتقلب مع الشارع: الخلفية، الكلمة، الأزرار، وكل حاجة.</p>
+    </header>
+
+    <div class="grid">
+      <article class="card reveal" style="--c:255,178,76">
+        <div class="card__art">
+          <img loading="lazy" decoding="async" src="assets/palm.png" alt="" style="left:-14%;top:-16%;width:74%;transform:rotate(-8deg)">
+          <img src="assets/hero_tube.png" alt="" style="left:50%;top:52%;width:52%;transform:translate(-50%,-50%)">
+          <img loading="lazy" decoding="async" src="assets/ped_galabeya.png" alt="" style="right:2%;bottom:-4%;width:34%;transform:rotate(6deg)">
+        </div>
+        <div class="card__meta">
+          <span class="card__num">٠١</span>
+          <h3>الشارع</h3>
+          <p>البداية. عوامة، شارع، وعربية جاية عليك.</p>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--c:255,91,74">
+        <div class="card__art">
+          <img loading="lazy" decoding="async" src="assets/car_red.png" alt="" style="left:2%;top:12%;width:38%;transform:rotate(-6deg)">
+          <img loading="lazy" decoding="async" src="assets/car_taxi.png" alt="" style="right:4%;top:4%;width:34%;transform:rotate(8deg)">
+          <img loading="lazy" decoding="async" src="assets/cart.png" alt="" style="left:40%;bottom:-6%;width:40%;transform:rotate(-8deg)">
+        </div>
+        <div class="card__meta">
+          <span class="card__num">٠٢</span>
+          <h3>الزحمة</h3>
+          <p>أربع عربيات في نفس الخط، ومفيش مساحة للغلط.</p>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--c:63,227,198">
+        <div class="card__art">
+          <img loading="lazy" decoding="async" src="assets/splash.png" alt="" style="left:50%;top:50%;width:82%;transform:translate(-50%,-50%)">
+          <img loading="lazy" decoding="async" src="assets/pipe.png" alt="" style="left:-6%;bottom:-8%;width:44%;transform:rotate(-10deg)">
+          <img loading="lazy" decoding="async" src="assets/worker.png" alt="" style="right:-2%;bottom:-6%;width:38%;transform:rotate(8deg)">
+        </div>
+        <div class="card__meta">
+          <span class="card__num">٠٣</span>
+          <h3>البركة</h3>
+          <p>٢٠ متر، بركة مياه، وعامل بيصلّح ماسورة.</p>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--c:183,156,255">
+        <div class="card__art">
+          <img loading="lazy" decoding="async" src="assets/splash.png" alt="" style="left:50%;bottom:-16%;width:96%;transform:translateX(-50%) rotate(8deg);opacity:.85">
+          <img src="assets/hero_tube.png" alt="" style="left:50%;top:44%;width:50%;transform:translate(-50%,-50%) rotate(-8deg)">
+          <img loading="lazy" decoding="async" src="assets/car_silver.png" alt="" style="right:4%;bottom:-8%;width:26%;transform:rotate(8deg);opacity:.9">
+        </div>
+        <div class="card__meta">
+          <span class="card__num">٠٤</span>
+          <h3>النطة</h3>
+          <p>من البركة لفوق. أعلى نقطة في الشارع.</p>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--c:242,200,121">
+        <div class="card__art">
+          <img loading="lazy" decoding="async" src="assets/kiosk.png" alt="" style="right:-6%;top:-10%;width:56%;transform:rotate(6deg)">
+          <img loading="lazy" decoding="async" src="assets/lamp.png" alt="" style="left:2%;top:-6%;width:34%;transform:rotate(-6deg)">
+          <img src="assets/hero_tube.png" alt="" style="left:46%;top:58%;width:44%;transform:translate(-50%,-50%) rotate(4deg)">
+        </div>
+        <div class="card__meta">
+          <span class="card__num">٠٥</span>
+          <h3>الليل</h3>
+          <p>النور الأصفر، الكشك، والشارع لسه مفتوح.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="facts" id="facts">
+    <div class="facts__inner">
+      <div class="fact reveal"><b>٢٠ م</b><span>كل ٢٠ متر منطقة دعم: بركة مياه وعامل بيصلّح.</span></div>
+      <div class="fact reveal"><b>١</b><span>محاولة واحدة. خبطة وتقع من العوامة.</span></div>
+      <div class="fact reveal"><b>٤٠</b><span>بكسل = متر واحد. الشارع بيتقاس بالمسطرة.</span></div>
+      <div class="fact reveal"><b>٠</b><span>محتاجة نت. اللعبة بتشتغل أوفلاين.</span></div>
+    </div>
+  </section>
+
+  <section class="play" id="play">
+    <div class="play__glow" aria-hidden="true"></div>
+    <h2 class="reveal">نزّل العوامة في الشارع</h2>
+    <p class="reveal">افتحها من المتصفح، من غير تحميل. محاولة واحدة بس… خلّيها تعدّي.</p>
+    <a class="btn btn--big reveal" href="https://kreim2027-cloud.github.io/float-game-godot/" target="_blank" rel="noopener">العب العوامة</a>
+  </section>
+
+  <footer class="foot">
+    <img src="assets/logo_emblem.png" alt="" width="30" height="30">
+    <span>العوامة في الشارع · ٢٠٢٧</span>
+    <a href="https://github.com/kreim2027-cloud/float-game-godot" target="_blank" rel="noopener">الكود على GitHub</a>
+  </footer>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
